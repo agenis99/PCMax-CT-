@@ -6,3 +6,6 @@ En Settings > Pages > Build and deployment, seleccionar Deploy from a branch, ma
 
 ## Validación
 Probar búsqueda, categorías, compra de ejemplo, cambio de perfil desde Cuenta, precios preferenciales, alta y edición de producto y descuento de inventario. Siguiente fase: Supabase Auth, RLS, almacenamiento y transacciones atómicas de inventario.
+
+## v0.3 — Galería de producto
+Ficha de demostración del HP ProDesk 400 G6 SFF con monitor HP, basada en las fotos proporcionadas. Imágenes exteriores retocadas con IA y comprimidas en WebP. Configuración de etiqueta pendiente de verificación física; precio, stock y costo sin confirmar, compra deshabilitada por defecto. Los usuarios que ya guardaron inventario local reciben el nuevo producto sin perder su estado previo.
