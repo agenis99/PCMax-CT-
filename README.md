@@ -12,3 +12,6 @@ Ficha de demostración del HP ProDesk 400 G6 SFF con monitor HP, basada en las f
 
 ## v0.4 — Precio y rentabilidad
 La ficha HP muestra un precio público propuesto de $5,499 MXN aun en vista de catálogo. Se mantiene sin compra habilitada hasta confirmar inventario. El panel simulado permite registrar costo, descuento de vendedor y reserva operativa y calcula la contribución. No se publican costos reales ni descuentos privados en el código; los datos ingresados se guardan solo en el navegador de prueba. Para producción se requiere protegerlos con autenticación, autorización y almacenamiento del servidor.
+
+## v0.5 — Asistente de compras
+Asistente de catálogo local accesible desde Inicio y la navegación del cliente/vendedor. Interpreta búsquedas en español, categorías, uso y presupuesto; muestra fichas dinámicas de productos visibles y permite agregar al carrito si hay unidades y el artículo está habilitado. No realiza compras automáticamente, no usa IA externa ni almacena conversaciones. Recomienda solo según datos del catálogo de prueba; evita afirmar compatibilidad o disponibilidad sin confirmar. Probar: computadora para oficina hasta $6,000; laptop; monitor; celular; componentes; gaming; modificar presupuesto; agregar al carrito.
